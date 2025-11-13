@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul, li {
+  list-style: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+#toaster{
+    height: 100vh;
+    background-color: #f1ecec;
+    display:flex;
+    align-items: center;
+    justify-content: center;   
+}
+#toaster{
+    position: relative;
+}
+#toaster button{
+    color: #fff;
+    padding: 10px;
+    display: inline-block;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: rgb(100, 89, 221);
+}
+#toaster .layout{
+    width: 100%;
+    height: 100%;
+    border-color: rgb(0,0,0,0.5);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+}
+#toaster .layout.Active{
+    visibility: visible;
+    opacity: 1;
+}
+#toaster .layout .card{
+    background-color: #fff;
+    width: 30%;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+#toaster .layout .card h2{
+    font-size: 20px;
+    margin: 10px 0;
+}
